@@ -12,6 +12,8 @@
 - [project_init](https://crates.io/crates/project_init) in rust, use mustache for templating but I have some issues with it (project template creation not obvious, github only) I could contributes but I have incompatible requirements.
 - [`skeleton`](https://crates.io/crates/skeleton), good idea but no template file, more like a script.
 - [`porteurbars`](https://crates.io/crates/porteurbars), very similar but I discovered it too late.
+- [`stamp`: A command line tool for creating one or more files from templates, written in Rust.](https://github.com/JakeStanger/stamp), created after ffizer
+- [`cargo-scaffold`: cargo scaffold lets you scaffold and generate projects described in a simple TOML file](https://github.com/iomentum/cargo-scaffold), created after ffizer
 
 ### Specialized
 
