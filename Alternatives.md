@@ -26,6 +26,7 @@ specialized to a platform, build tool,...
 - [`Maven – Archetypes`](https://maven.apache.org/guides/introduction/introduction-to-archetypes.html) require java + maven, target maven ecosystem
 - [cargo-generate](https://github.com/ashleygwilliams/cargo-generate), limited capabilities, target rust/cargo ecosystem
 - [mlf-core](https://mlf-core.readthedocs.io/en/latest/index.html) to create (and to update/sync) mlflow project
+
 ## Features Comparison
 
 *TODO*
